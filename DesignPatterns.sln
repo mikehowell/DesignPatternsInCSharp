@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Builder", "Builder\Builder.csproj", "{126BB69D-317E-4F4D-A86F-A330E75106F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Factory", "Factory\Factory.csproj", "{F7795D23-186F-41BC-A710-CE03A7536405}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Singleton", "Singleton\Singleton.csproj", "{D96E4F2E-EBFB-4DF9-A70B-2DF795EF5675}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Strategy", "Strategy\Strategy.csproj", "{28E44CF9-C76D-4100-838C-EC30F56146C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Observer", "Observer\Observer.csproj", "{1C14848A-C8A1-418D-8F7A-891BDEF4937A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Decorator", "Decorator\Decorator.csproj", "{8C38246C-EEEA-43F2-93D2-C513BA22E9CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Facade", "Facade\Facade.csproj", "{A49DF1E6-053F-4CEC-A6B2-E5DFA73A33EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Template", "Template\Template.csproj", "{E5D920E8-61DE-46FF-BFA1-26F92AE8231B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{126BB69D-317E-4F4D-A86F-A330E75106F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{126BB69D-317E-4F4D-A86F-A330E75106F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{126BB69D-317E-4F4D-A86F-A330E75106F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{126BB69D-317E-4F4D-A86F-A330E75106F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7795D23-186F-41BC-A710-CE03A7536405}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7795D23-186F-41BC-A710-CE03A7536405}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7795D23-186F-41BC-A710-CE03A7536405}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7795D23-186F-41BC-A710-CE03A7536405}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D96E4F2E-EBFB-4DF9-A70B-2DF795EF5675}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D96E4F2E-EBFB-4DF9-A70B-2DF795EF5675}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D96E4F2E-EBFB-4DF9-A70B-2DF795EF5675}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D96E4F2E-EBFB-4DF9-A70B-2DF795EF5675}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28E44CF9-C76D-4100-838C-EC30F56146C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28E44CF9-C76D-4100-838C-EC30F56146C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28E44CF9-C76D-4100-838C-EC30F56146C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28E44CF9-C76D-4100-838C-EC30F56146C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1C14848A-C8A1-418D-8F7A-891BDEF4937A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C14848A-C8A1-418D-8F7A-891BDEF4937A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C14848A-C8A1-418D-8F7A-891BDEF4937A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C14848A-C8A1-418D-8F7A-891BDEF4937A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8C38246C-EEEA-43F2-93D2-C513BA22E9CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C38246C-EEEA-43F2-93D2-C513BA22E9CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C38246C-EEEA-43F2-93D2-C513BA22E9CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C38246C-EEEA-43F2-93D2-C513BA22E9CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A49DF1E6-053F-4CEC-A6B2-E5DFA73A33EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A49DF1E6-053F-4CEC-A6B2-E5DFA73A33EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A49DF1E6-053F-4CEC-A6B2-E5DFA73A33EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A49DF1E6-053F-4CEC-A6B2-E5DFA73A33EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5D920E8-61DE-46FF-BFA1-26F92AE8231B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5D920E8-61DE-46FF-BFA1-26F92AE8231B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5D920E8-61DE-46FF-BFA1-26F92AE8231B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5D920E8-61DE-46FF-BFA1-26F92AE8231B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
